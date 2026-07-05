@@ -1,0 +1,485 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+h1 {
+    height: 20vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    font-size: 3em;
+    font-weight: 900;
+    color: rgba(22, 130, 22, 0.683);
+    border-bottom: 1vh solid rgba(22, 130, 22, 0.683);
+
+}
+
+body {
+    background-color: black;
+}
+
+.parent {
+    height: 80vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.calbox {
+    height: 58vh;
+    width: 30vw;
+    border: 5px solid rgba(22, 130, 22, 0.683);
+    border-radius: 15px;
+
+}
+
+.screen {
+    height: 8vh;
+    width: 25vw;
+    border: 4px solid rgba(22, 130, 22, 0.683);
+    margin: 2vh 2.2vw;
+    border-radius: 8px;
+    font-size: 1.4em;
+    font-weight: 800;
+    color: rgb(156, 115, 74);
+}
+
+.flexbox1 {
+    height: 6vh;
+    width: 25vw;
+    margin: 1.8vh 2.4vw;
+    gap: 2.2vw;
+    display: flex;
+    margin-top: 0vh;
+}
+
+.flexbox2 {
+    height: 6vh;
+    width: 25vw;
+    margin: 1.8vh 2.4vw;
+    gap: 2.2vw;
+    display: flex;
+}
+
+.flexbox3 {
+    height: 6vh;
+    width: 25vw;
+    margin: 1.8vh 2.4vw;
+    gap: 2.2vw;
+    display: flex;
+}
+
+.flexbox4 {
+    height: 6vh;
+    width: 25vw;
+    margin: 1.8vh 2.4vw;
+    gap: 2.2vw;
+    display: flex;
+}
+
+.flexbox5 {
+    height: 6vh;
+    width: 25vw;
+    margin: 1.8vh 2.4vw;
+    gap: 2.2vw;
+    display: flex;
+    margin-bottom: 0vh;
+}
+
+
+.flexbox1 .el {
+    height: 4vh;
+    width: 5vw;
+    border: 2px solid rgba(22, 130, 22, 0.683);
+    border-radius: 5px;
+    color: rgba(22, 130, 22, 0.683);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-weight: 800;
+}
+
+.flexbox2 .el2 {
+    height: 4vh;
+    width: 5vw;
+    border: 2px solid rgba(22, 130, 22, 0.683);
+    border-radius: 5px;
+    color: rgba(22, 130, 22, 0.683);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    font-weight: 800;
+}
+
+.flexbox3 .el3 {
+    height: 4vh;
+    width: 5vw;
+    border: 2px solid rgba(22, 130, 22, 0.683);
+    border-radius: 5px;
+    color: rgba(22, 130, 22, 0.683);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    font-weight: 800;
+}
+
+.flexbox4 .el4 {
+    height: 4vh;
+    width: 5vw;
+    border: 2px solid rgba(22, 130, 22, 0.683);
+    border-radius: 5px;
+    color: rgba(22, 130, 22, 0.683);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    font-weight: 800;
+}
+
+.flexbox5 .el5 {
+    height: 4vh;
+    width: 5vw;
+    border: 2px solid rgba(22, 130, 22, 0.683);
+    border-radius: 5px;
+    color: rgba(22, 130, 22, 0.683);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    font-weight: 800;
+}
+
+.calbox .flexbox1 .el:hover {
+    background-color: rgba(22, 130, 22, 0.683);
+    color: black;
+
+}
+
+.calbox .flexbox2 .el2:hover {
+    background-color: rgba(22, 130, 22, 0.683);
+    color: black;
+}
+
+.calbox .flexbox3 .el3:hover {
+    background-color: rgba(22, 130, 22, 0.683);
+    color: black;
+}
+
+.calbox .flexbox4 .el4:hover {
+    background-color: rgba(22, 130, 22, 0.683);
+    color: black;
+}
+
+.calbox .flexbox5 .el5:hover {
+    background-color: rgba(22, 130, 22, 0.683);
+    color: black;
+}
+
+.enter {
+    height: 4vh;
+    width: 25vw;
+    margin: 2vh 2.4vw;
+    color: rgba(22, 130, 22, 0.683);
+    border: 2px solid rgba(22, 130, 22, 0.683);
+    border-radius: 5px;
+    margin-top: 0;
+    font-weight: 800;
+}
+.enter:hover{
+    background-color: rgba(22, 130, 22, 0.683);
+    color: black;
+}
+
+@media(max-width: 965px) {
+    .calbox {
+        width: 35vw;
+    }
+
+    .screen {
+        width: 30vw;
+    }
+
+    .flexbox1 {
+        width: 30vw;
+        gap: 1.45vw;
+    }
+
+    .flexbox2 {
+        width: 30vw;
+        gap: 1.45vw;
+    }
+
+    .flexbox3 {
+        width: 30vw;
+        gap: 1.45vw;
+    }
+
+    .flexbox4 {
+        width: 30vw;
+        gap: 1.45vw;
+    }
+
+    .flexbox5 {
+        width: 30vw;
+        gap: 1.45vw;
+    }
+
+    .flexbox1 .el {
+        width: 6vw;
+    }
+
+    .flexbox2 .el2 {
+        width: 6vw;
+    }
+
+    .flexbox3 .el3 {
+        width: 6vw;
+    }
+
+    .flexbox4 .el4 {
+        width: 6vw;
+    }
+
+    .flexbox5 .el5 {
+        width: 6vw;
+    }
+}
+
+@media(max-width: 760px) {
+    .calbox {
+        width: 40vw;
+    }
+
+    .screen {
+        width: 35vw;
+    }
+
+    .flexbox1 {
+        width: 35vw;
+        gap: 1.63vw;
+    }
+
+    .flexbox2 {
+        width: 35vw;
+        gap: 1.63vw;
+    }
+
+    .flexbox3 {
+        width: 35vw;
+        gap: 1.63vw;
+    }
+
+    .flexbox4 {
+        width: 35vw;
+        gap: 1.63vw;
+    }
+
+    .flexbox5 {
+        width: 35vw;
+        gap: 1.63vw;
+    }
+
+    .flexbox1 .el {
+        width: 7vw;
+    }
+
+    .flexbox2 .el2 {
+        width: 7vw;
+    }
+
+    .flexbox3 .el3 {
+        width: 7vw;
+    }
+
+    .flexbox4 .el4 {
+        width: 7vw;
+    }
+
+    .flexbox5 .el5 {
+        width: 7vw;
+    }
+
+}
+
+@media(max-width: 665px) {
+    .calbox {
+        width: 45vw;
+    }
+
+    .screen {
+        width: 40vw;
+    }
+
+    .flexbox1 {
+        width: 40vw;
+        gap: 1.78vw;
+    }
+
+    .flexbox2 {
+        width: 40vw;
+        gap: 1.78vw;
+    }
+
+    .flexbox3 {
+        width: 40vw;
+        gap: 1.78vw;
+    }
+
+    .flexbox4 {
+        width: 40vw;
+        gap: 1.78vw;
+    }
+
+    .flexbox5 {
+        width: 40vw;
+        gap: 1.78vw;
+    }
+
+    .flexbox1 .el {
+        width: 8vw;
+    }
+
+    .flexbox2 .el2 {
+        width: 8vw;
+    }
+
+    .flexbox3 .el3 {
+        width: 8vw;
+    }
+
+    .flexbox4 .el4 {
+        width: 8vw;
+    }
+
+    .flexbox5 .el5 {
+        width: 8vw;
+    }
+}
+
+@media(max-width: 600px) {
+    .calbox {
+        width: 45vw;
+    }
+
+    .screen {
+        width: 40vw;
+    }
+
+    .flexbox1 {
+        width: 40vw;
+        gap: 1.9vw;
+    }
+
+    .flexbox2 {
+        width: 40vw;
+        gap: 1.9vw;
+    }
+
+    .flexbox3 {
+        width: 40vw;
+        gap: 1.9vw;
+    }
+
+    .flexbox4 {
+        width: 40vw;
+        gap: 1.9vw;
+    }
+
+    .flexbox5 {
+        width: 40vw;
+        gap: 1.9vw;
+    }
+
+    .flexbox1 .el {
+        width: 8vw;
+    }
+
+    .flexbox2 .el2 {
+        width: 8vw;
+    }
+
+    .flexbox3 .el3 {
+        width: 8vw;
+    }
+
+    .flexbox4 .el4 {
+        width: 8vw;
+    }
+
+    .flexbox5 .el5 {
+        width: 8vw;
+    }
+
+    .flexbox5 .enter {
+        font-size: 0.8em;
+    }
+}
+
+@media(max-width: 400px) {
+    .calbox {
+        width: 55vw;
+    }
+
+    .screen {
+        width: 50vw;
+    }
+
+    .flexbox1 {
+        width: 51vw;
+        gap: 3.3vw;
+    }
+
+    .flexbox2 {
+        width: 51vw;
+        gap: 3.3vw;
+    }
+
+    .flexbox3 {
+        width: 51vw;
+        gap: 3.3vw;
+    }
+
+    .flexbox4 {
+        width: 51vw;
+        gap: 3.3vw;
+    }
+
+    .flexbox5 {
+        width: 51vw;
+        gap: 3.3vw;
+    }
+
+    .flexbox1 .el {
+        width: 9vw;
+    }
+
+    .flexbox2 .el2 {
+        width: 9vw;
+    }
+
+    .flexbox3 .el3 {
+        width: 9vw;
+    }
+
+    .flexbox4 .el4 {
+        width: 9vw;
+    }
+
+    .flexbox5 .el5 {
+        width: 9vw;
+    }
+
+    .flexbox5 .enter {
+        font-size: 0.7em;
+    }
+}
