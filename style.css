@@ -39,58 +39,28 @@ body {
 .screen {
     height: 8vh;
     width: 25vw;
-    border: 4px solid rgba(22, 130, 22, 0.683);
+    border: 1px solid rgba(22, 130, 22, 0.683);
     margin: 2vh 2.2vw;
     border-radius: 8px;
+    border: 2px solid rgba(22, 130, 22, 0.683);
     font-size: 1.4em;
     font-weight: 800;
     color: rgb(156, 115, 74);
 }
 
-.flexbox1 {
+.flexbox {
     height: 6vh;
     width: 25vw;
     margin: 1.8vh 2.4vw;
-    gap: 2.2vw;
+    gap: 2.5vw;
     display: flex;
     margin-top: 0vh;
 }
 
-.flexbox2 {
-    height: 6vh;
-    width: 25vw;
-    margin: 1.8vh 2.4vw;
-    gap: 2.2vw;
-    display: flex;
-}
-
-.flexbox3 {
-    height: 6vh;
-    width: 25vw;
-    margin: 1.8vh 2.4vw;
-    gap: 2.2vw;
-    display: flex;
-}
-
-.flexbox4 {
-    height: 6vh;
-    width: 25vw;
-    margin: 1.8vh 2.4vw;
-    gap: 2.2vw;
-    display: flex;
-}
-
-.flexbox5 {
-    height: 6vh;
-    width: 25vw;
-    margin: 1.8vh 2.4vw;
-    gap: 2.2vw;
-    display: flex;
-    margin-bottom: 0vh;
-}
 
 
-.flexbox1 .el {
+
+.flexbox .el {
     height: 4vh;
     width: 5vw;
     border: 2px solid rgba(22, 130, 22, 0.683);
@@ -103,87 +73,14 @@ body {
     font-weight: 800;
 }
 
-.flexbox2 .el2 {
-    height: 4vh;
-    width: 5vw;
-    border: 2px solid rgba(22, 130, 22, 0.683);
-    border-radius: 5px;
-    color: rgba(22, 130, 22, 0.683);
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    align-items: center;
 
-    font-weight: 800;
-}
 
-.flexbox3 .el3 {
-    height: 4vh;
-    width: 5vw;
-    border: 2px solid rgba(22, 130, 22, 0.683);
-    border-radius: 5px;
-    color: rgba(22, 130, 22, 0.683);
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    align-items: center;
-
-    font-weight: 800;
-}
-
-.flexbox4 .el4 {
-    height: 4vh;
-    width: 5vw;
-    border: 2px solid rgba(22, 130, 22, 0.683);
-    border-radius: 5px;
-    color: rgba(22, 130, 22, 0.683);
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    align-items: center;
-
-    font-weight: 800;
-}
-
-.flexbox5 .el5 {
-    height: 4vh;
-    width: 5vw;
-    border: 2px solid rgba(22, 130, 22, 0.683);
-    border-radius: 5px;
-    color: rgba(22, 130, 22, 0.683);
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    align-items: center;
-
-    font-weight: 800;
-}
-
-.calbox .flexbox1 .el:hover {
+.calbox .flexbox .el:hover {
     background-color: rgba(22, 130, 22, 0.683);
     color: black;
 
 }
 
-.calbox .flexbox2 .el2:hover {
-    background-color: rgba(22, 130, 22, 0.683);
-    color: black;
-}
-
-.calbox .flexbox3 .el3:hover {
-    background-color: rgba(22, 130, 22, 0.683);
-    color: black;
-}
-
-.calbox .flexbox4 .el4:hover {
-    background-color: rgba(22, 130, 22, 0.683);
-    color: black;
-}
-
-.calbox .flexbox5 .el5:hover {
-    background-color: rgba(22, 130, 22, 0.683);
-    color: black;
-}
 
 .enter {
     height: 4vh;
@@ -204,55 +101,23 @@ body {
     .calbox {
         width: 35vw;
     }
-
+    .enter{
+        width: 30vw;
+    }
     .screen {
         width: 30vw;
     }
 
-    .flexbox1 {
+    .flexbox {
         width: 30vw;
-        gap: 1.45vw;
+        gap: 2vw;
     }
 
-    .flexbox2 {
-        width: 30vw;
-        gap: 1.45vw;
-    }
-
-    .flexbox3 {
-        width: 30vw;
-        gap: 1.45vw;
-    }
-
-    .flexbox4 {
-        width: 30vw;
-        gap: 1.45vw;
-    }
-
-    .flexbox5 {
-        width: 30vw;
-        gap: 1.45vw;
-    }
-
-    .flexbox1 .el {
+    .flexbox .el {
         width: 6vw;
     }
 
-    .flexbox2 .el2 {
-        width: 6vw;
-    }
-
-    .flexbox3 .el3 {
-        width: 6vw;
-    }
-
-    .flexbox4 .el4 {
-        width: 6vw;
-    }
-
-    .flexbox5 .el5 {
-        width: 6vw;
-    }
+    
 }
 
 @media(max-width: 760px) {
@@ -263,51 +128,22 @@ body {
     .screen {
         width: 35vw;
     }
-
-    .flexbox1 {
+    .enter {
         width: 35vw;
-        gap: 1.63vw;
     }
 
-    .flexbox2 {
+
+    .flexbox {
         width: 35vw;
-        gap: 1.63vw;
+        gap: 2.33vw;
     }
 
-    .flexbox3 {
-        width: 35vw;
-        gap: 1.63vw;
-    }
+    
 
-    .flexbox4 {
-        width: 35vw;
-        gap: 1.63vw;
-    }
-
-    .flexbox5 {
-        width: 35vw;
-        gap: 1.63vw;
-    }
-
-    .flexbox1 .el {
+    .flexbox .el {
         width: 7vw;
     }
 
-    .flexbox2 .el2 {
-        width: 7vw;
-    }
-
-    .flexbox3 .el3 {
-        width: 7vw;
-    }
-
-    .flexbox4 .el4 {
-        width: 7vw;
-    }
-
-    .flexbox5 .el5 {
-        width: 7vw;
-    }
 
 }
 
@@ -319,51 +155,23 @@ body {
     .screen {
         width: 40vw;
     }
-
-    .flexbox1 {
+    .enter{
         width: 40vw;
-        gap: 1.78vw;
     }
 
-    .flexbox2 {
+    .flexbox {
         width: 40vw;
-        gap: 1.78vw;
+        gap: 2.66vw;
     }
 
-    .flexbox3 {
-        width: 40vw;
-        gap: 1.78vw;
-    }
+    
 
-    .flexbox4 {
-        width: 40vw;
-        gap: 1.78vw;
-    }
 
-    .flexbox5 {
-        width: 40vw;
-        gap: 1.78vw;
-    }
-
-    .flexbox1 .el {
+    .flexbox .el {
         width: 8vw;
     }
 
-    .flexbox2 .el2 {
-        width: 8vw;
-    }
-
-    .flexbox3 .el3 {
-        width: 8vw;
-    }
-
-    .flexbox4 .el4 {
-        width: 8vw;
-    }
-
-    .flexbox5 .el5 {
-        width: 8vw;
-    }
+    
 }
 
 @media(max-width: 600px) {
@@ -374,55 +182,22 @@ body {
     .screen {
         width: 40vw;
     }
-
-    .flexbox1 {
+     .enter{
         width: 40vw;
-        gap: 1.9vw;
+     }
+    .flexbox {
+        width: 40vw;
+        gap: 2.66vw;
     }
 
-    .flexbox2 {
-        width: 40vw;
-        gap: 1.9vw;
-    }
+    
 
-    .flexbox3 {
-        width: 40vw;
-        gap: 1.9vw;
-    }
-
-    .flexbox4 {
-        width: 40vw;
-        gap: 1.9vw;
-    }
-
-    .flexbox5 {
-        width: 40vw;
-        gap: 1.9vw;
-    }
-
-    .flexbox1 .el {
+    .flexbox .el {
         width: 8vw;
     }
 
-    .flexbox2 .el2 {
-        width: 8vw;
-    }
-
-    .flexbox3 .el3 {
-        width: 8vw;
-    }
-
-    .flexbox4 .el4 {
-        width: 8vw;
-    }
-
-    .flexbox5 .el5 {
-        width: 8vw;
-    }
-
-    .flexbox5 .enter {
-        font-size: 0.8em;
-    }
+   
+    
 }
 
 @media(max-width: 400px) {
@@ -433,53 +208,20 @@ body {
     .screen {
         width: 50vw;
     }
-
-    .flexbox1 {
-        width: 51vw;
-        gap: 3.3vw;
+    .enter{
+        width: 50vw;
     }
 
-    .flexbox2 {
+    .flexbox {
         width: 51vw;
-        gap: 3.3vw;
+        gap: 5vw;
     }
 
-    .flexbox3 {
-        width: 51vw;
-        gap: 3.3vw;
-    }
+    
 
-    .flexbox4 {
-        width: 51vw;
-        gap: 3.3vw;
-    }
-
-    .flexbox5 {
-        width: 51vw;
-        gap: 3.3vw;
-    }
-
-    .flexbox1 .el {
+    .flexbox .el {
         width: 9vw;
     }
 
-    .flexbox2 .el2 {
-        width: 9vw;
-    }
-
-    .flexbox3 .el3 {
-        width: 9vw;
-    }
-
-    .flexbox4 .el4 {
-        width: 9vw;
-    }
-
-    .flexbox5 .el5 {
-        width: 9vw;
-    }
-
-    .flexbox5 .enter {
-        font-size: 0.7em;
-    }
+   
 }
